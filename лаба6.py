@@ -31,7 +31,6 @@ def build_tree(values):
     return root
 
 
-# ==================== ЗАДАЧА A ====================
 def is_symmetric(root):
     def mirror(left, right):
         if left is None and right is None:
@@ -50,7 +49,6 @@ def is_symmetric(root):
     return mirror(root.left, root.right)
 
 
-# ==================== ЗАДАЧА B ====================
 def diameter_of_binary_tree(root):
     max_diameter = 0
 
@@ -70,7 +68,6 @@ def diameter_of_binary_tree(root):
     return max_diameter
 
 
-# ==================== ЗАДАЧА C ====================
 def is_cousins(root, x, y):
     info = {}
 
@@ -95,7 +92,6 @@ def is_cousins(root, x, y):
     return depth_x == depth_y and parent_x != parent_y
 
 
-# ==================== ПРОВЕРКА РАБОТЫ ====================
 if __name__ == "__main__":
     print("=== Задача A: Симметричное дерево ===")
     root_a1 = build_tree([1, 2, 2, 3, 4, 4, 3])
